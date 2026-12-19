@@ -2,7 +2,7 @@
 
 A simple web app that converts an amount from one currency to another using live exchange rates. Built with HTML, CSS and vanilla JavaScript.
 
-**Live demo:** https://Shashank000001.github.io/currency-converter/
+**Live demo:** https://Shashank000001.github.io/currency_converter/
 
 ## Features
 
