@@ -35,7 +35,7 @@ currency-converter/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/currency-converter.git
+   git clone https://github.com/Shashank000001/currency_converter.git
    ```
 2. Open the folder and double-click `index.html` to open it in your browser.
 
